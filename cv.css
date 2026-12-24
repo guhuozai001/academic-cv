@@ -35,11 +35,17 @@ dl {display:grid;grid-template-columns:8.35em minmax(0,1fr);gap:.08em 0}
 #awards dl {grid-template-columns:4.35em minmax(0,1fr)}
 dt {font-variant-numeric:tabular-nums}
 dd {min-width:0}
-#education dd strong {font-weight:400}
+:is(#education,#work) dd strong {font-weight:400}
 #papers {counter-reset:paper}
 .paper,.project {position:relative;overflow-wrap:break-word;break-inside:avoid}
 .paper {counter-increment:paper;padding-left:1.85em;line-height:1.4}
 .paper+.paper {margin-top:.27em}
+/* 正文两端对齐，末行左对齐，卷期和页码不拆行。 */
+.paper p {text-align:justify;text-align-last:left;word-break:normal;overflow-wrap:normal;text-wrap:pretty}
+.paper[lang="en"] p {text-justify:inter-word}
+.paper[lang="zh-CN"] p {text-justify:inter-character}
+.paper[lang="zh-CN"] em {font-style:normal}
+.paper .volume {white-space:nowrap}
 .paper:before {content:"[" counter(paper) "]";position:absolute;left:0;color:var(--accent)}
 .paper a {color:inherit}
 .paper a:hover,.paper a:focus-visible {color:var(--accent)}
@@ -85,7 +91,7 @@ dd {min-width:0}
 }
 @media screen and (max-width:665px) {
   body {padding:0 16px 18px;font-size:16.5px;line-height:1.5}
-  nav {min-height:40px;gap:clamp(10px,3.3vw,18px);font-size:14px}
+  nav {min-height:40px;gap:clamp(7px,2.6vw,16px);font-size:14px}
   .print span {display:none}
   .bar {margin-bottom:12px}
   .intro {display:block;position:relative}
@@ -101,13 +107,14 @@ dd {min-width:0}
   .filters button {padding:4px 1px}
   h2 {font-size:1.17em}
   .paper {padding-left:1.55em;line-height:1.42}
+  .paper[lang="en"] p {hyphens:auto;hyphenate-limit-chars:7 3 3}
   .paper+.paper,.project+.project {margin-top:.42em}
   .project p {grid-template-columns:2.5em minmax(0,1fr) auto}
   .agency,.number {font-size:.94em}
   .project p {column-gap:2px}
-  #education dl {display:block}
-  #education dt {color:var(--accent)}
-  #education dd+dt {margin-top:.35em}
+  :is(#education,#work) dl {display:block}
+  :is(#education,#work) dt {color:var(--accent)}
+  :is(#education,#work) dd+dt {margin-top:.35em}
   #awards dl {grid-template-columns:3.7em 1fr;gap:.35em 0}
   footer {gap:.8em;font-size:13px;flex-wrap:wrap}
 }
@@ -116,26 +123,27 @@ dd {min-width:0}
   .filters {gap:4px;font-size:12px}
   .brand {font-size:13px}
   .agency,.number {grid-column:2/4;text-align:left}
-  nav {gap:9px}
+  nav {gap:7px;font-size:13px}
 }
 
 /* A4 单页打印保留全部记录，筛选状态只在屏幕上生效 */
-@page {size:A4 portrait;margin:14mm 11.5mm}
+@page {size:A4 portrait;margin:12mm 11.5mm}
 @media print {
   body {font-size:10pt;line-height:1.36;color:#111}
   .bar,.skip,.filters,footer,.online {display:none}
   .intro {grid-template-columns:1fr 48pt;gap:10pt}
   h1 {font-size:18pt;margin-bottom:2pt}
   .roman {font-size:13pt}
-  section.level2 {margin-top:7.5pt}
-  h2 {font-size:12pt;line-height:1.24;margin-bottom:3pt;padding:0;border-bottom:1pt solid var(--rule)}
+  section.level2 {margin-top:6pt}
+  h2 {font-size:12pt;line-height:1.24;margin-bottom:2pt;padding:0;border-bottom:1pt solid var(--rule)}
   h2:after {display:none}
   .paper {line-height:1.3}
   .paper+.paper {margin-top:2.5pt}
-  .journal {white-space:nowrap}
-  .project+.project {margin-top:1.45pt}
+  .paper[lang="en"] p {letter-spacing:-.12pt}
+  .paper .note {white-space:nowrap}
+  .project+.project {margin-top:1.2pt}
   .project p {grid-template-columns:2.7em minmax(0,1fr) 11.6em 7.8em}
   .number,.agency {color:inherit}
   .paper .note,.paper:before,.role,a {color:inherit}
-  dl {gap:1.5pt 0}
+  dl {gap:1pt 0}
 }
