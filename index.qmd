@@ -1,0 +1,285 @@
+---
+pagetitle: "谷世广 · Shiguang Gu | 学术简历"
+description: "谷世广，贵州财经大学经济学院政治经济学博士研究生。研究企业竞争、产业链韧性与农村金融。"
+lang: zh-CN
+format:
+  html:
+    minimal: true
+    theme: none
+    title-block-style: none
+    css: cv.css
+    embed-resources: true
+    anchor-sections: false
+    toc: false
+    section-divs: true
+    smooth-scroll: false
+    html-math-method: plain
+---
+
+```{=html}
+<a href="#papers" class="skip">跳至学术论文</a>
+<header class="bar" id="top">
+  <nav aria-label="简历目录">
+    <a class="brand" href="#top"><span>谷</span>学术简历</a>
+    <a href="#papers">论文</a>
+    <a href="#projects">项目</a>
+    <a href="#education">经历</a>
+    <a href="#awards">荣誉</a>
+    <button class="print" onclick="window.print()" aria-label="打印简历或另存为 PDF" title="打印或另存为 PDF"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6zM16 11.5h2"/></svg><span>打印简历</span></button>
+  </nav>
+</header>
+```
+
+::: {.intro}
+::: {.portrait}
+![](portrait.svg){alt="谷世广的个人照片" width="164" height="229"}
+:::
+
+::: {.bio}
+# 谷世广 [Shiguang Gu]{.roman lang="en"} {.name .unnumbered}
+
+[贵州财经大学经济学院]{.school} [政治经济学博士研究生]{.degree}
+
+::: {.focus}
+我研究制造业企业的竞争行为与供应链韧性，尤其关注当产能扩张快于市场需求增长时，企业如何调整定价和投资。我的研究也涉及农村金融、城乡收入差距与农业生产效率。
+:::
+
+::: {.social}
+[ORCID [0009-0007-1041-2032]{.id}](https://orcid.org/0009-0007-1041-2032){.orcid}
+[GitHub](https://github.com/guhuozai001){.github}
+:::
+:::
+:::
+
+## 学术论文 [Publications]{.en} {#papers}
+
+::: {.paper .corresponding}
+[2026.12]{.date}
+
+[Production Expansion, Market Absorption, and Margin-Sacrificing Competition in Manufacturing Firms: Evidence from Chinese A-Share Listed Companies](https://www.mdpi.com/2071-1050/19/1/48)
+
+Aijun Yang, Di Sang, **Shiguang Gu** [通讯作者]{.role}
+
+*Sustainability* 2027, 19(1), 48. [2026 年 12 月 23 日在线发表]{.online}
+:::
+
+::: {.paper .corresponding}
+[2026.09]{.date}
+
+[Expanded-Reproduction Blockade and Involutionary Price Competition: Implications for Corporate Sustainability in Chinese A-Share Listed Firms](https://doi.org/10.3390/su18189514)
+
+Aijun Yang, **Shiguang Gu** [通讯作者]{.role}
+
+*Sustainability* 2026, 18(18), 9514.
+:::
+
+::: {.paper .first}
+[2024]{.date}
+
+[The Impact of Inclusive Finance on Reducing the Urban-Rural Income Gap in Henan Province: An Analytical Study](https://doi.org/10.32996/jefas.2024.6.4.2)
+
+**Shiguang Gu**, Min Li, Yongchun Ma
+
+*Journal of Economics, Finance and Accounting Studies* 2024, 6(4), 9–19.
+:::
+
+::: {.paper .first}
+[2024]{.date}
+
+[Exploring the Linkage Effects between Coking Coal Futures and Carbon Emission Rights Prices under the Dual-Carbon Framework](https://doi.org/10.5539/ibr.v17n4p65)
+
+**Shiguang Gu**, Min Li, Sang Di
+
+*International Business Research* 2024, 17(4).
+:::
+
+::: {.paper .first}
+[2024]{.date}
+
+[Forecasting Corn Futures Prices Using the LSTM Model](https://doi.org/10.70267/st9q2c95)
+
+**Shiguang Gu**, Min Li
+
+*Financial Economics Research* 2024, 1(1), 1–16.
+:::
+
+::: {.paper}
+[2023]{.date}
+
+农业生产效率测度及时空分异研究——基于 DEA-SBM 模型分析
+
+李敏，**谷世广**
+
+《农村经济与科技》2023，34(24)，4–7。
+:::
+
+## 科研项目 [Research projects]{.en} {#projects}
+
+::: {.project .lead}
+主持
+
+女性高管进入与企业新增价值增长的机制与路径研究
+
+2026 年度贵州财经大学科学研究项目　2026ZXSY266
+:::
+
+::: {.project}
+参研
+
+数据要素市场化赋能河南科技创新与产业创新深度融合机制研究
+
+河南省社科规划项目　2026 年 11 月立项
+:::
+
+::: {.project}
+参研
+
+河南制造业供应链网络风险识别、传导与治理路径研究
+
+2027 年度河南省软科学项目
+:::
+
+::: {.project}
+参研
+
+数智赋能河南制造业产业链自主可控的机制与实现路径研究
+
+2027 年度河南省软科学项目
+:::
+
+::: {.project}
+参研
+
+数字化转型与企业责任文化协同对绿色创新的影响研究
+
+2026 年度商业文化与区域协同发展研究课题　2026023
+:::
+
+::: {.project}
+参研
+
+数字技术赋能河南制造业供应链韧性的机理与路径研究
+
+河南省哲学社会科学项目　2026C013　2026 年 7 月结项
+:::
+
+::: {.project}
+参研
+
+耐心资本促进贵州制造业数实融合的机制与对策研究
+
+贵州省 2025 年研究生科研基金项目　2025YJSKYJJ243
+:::
+
+::: {.project}
+参研
+
+数字化绿色化协同赋能贵州企业创新韧性的影响机制与实现路径研究
+
+贵州省 2025 年研究生科研基金项目　2025YJSKYJJ219
+:::
+
+::: {.project}
+参研
+
+河南省农业产业集群数智化升级路径研究
+
+2025 年度河南省软科学项目　252400410110
+:::
+
+::: {.project}
+参研
+
+数字化赋能河南省高等教育高质量发展路径研究——以地方高校为例
+
+河南省高等学校重点科研项目软科学研究计划项目　24B790006
+:::
+
+::: {.project}
+参研
+
+河南省新质生产力助力绿色低碳经济发展研究
+
+新乡市社科联调研课题　SKL-2024-157
+:::
+
+::: {.project}
+参研
+
+数字经济赋能新乡市乡村振兴的机制与路径研究
+
+新乡市政府决策研究招标课题　B24346　已结项
+:::
+
+::: {.project}
+参研
+
+数字普惠金融赋能贵州乡村旅游发展的机制与路径研究
+
+贵州省 2023 年度哲学社会科学规划课题　23GZQN17
+:::
+
+## 教育与经历 [Background]{.en} {#education}
+
+2025.09 至今
+:   **贵州财经大学**　经济学院，政治经济学，博士研究生在读，预计 2029 年 6 月毕业
+
+2022.09 – 2025.07
+:   **河南科技学院**　经济管理学院，农村发展，硕士
+
+2020.01 – 2022.09
+:   **创业经历**　在河南新乡经营咖啡馆
+
+2014.09 – 2019.09
+:   **南昌职业大学**　信息技术系，电子商务，专科。2016 年 9 月至 2018 年 9 月服役，退役后复学。
+
+## 荣誉与奖励 [Honors and awards]{.en} {#awards}
+
+2026
+:   研究生二等学业奖学金
+
+2025
+:   河南省优秀学位论文
+
+2024
+:   新乡市社会科学优秀成果二等奖《河南省新质生产力助力绿色低碳经济发展研究》\
+    研究生一等学业奖学金\
+    第十届全国大学生能源经济大赛河南省省赛一等奖\
+    第六届“郑商所杯”全国大学生金融模拟交易大赛校一等奖
+
+2023
+:   研究生三等学业奖学金\
+    第九届全国大学生统计建模大赛河南省研究生组三等奖\
+    第十三届全国大学生电子商务“创新、创意及创业”挑战赛校二等奖
+
+2022
+:   研究生二等学业奖学金、校征兵先进个人、优秀退役大学生
+
+```{=html}
+<footer><span>谷世广　Shiguang Gu</span><a href="https://github.com/guhuozai001/academic-cv">Quarto 源码 ↗</a><a href="#top">返回顶部 ↑</a></footer>
+<script>
+for (const [id, item, options] of [
+  ['papers','.paper',[['全部',''],['第一作者','first'],['通讯作者','corresponding']]],
+  ['projects','.project',[['全部',''],['主持','lead'],['参研','participant']]]
+]) {
+  const section = document.getElementById(id);
+  const list = Array.from(section.querySelectorAll(item));
+  const group = document.createElement('div');
+  group.className = 'filters';
+  group.setAttribute('role','group');
+  group.setAttribute('aria-label',id === 'papers' ? '按作者身份筛选论文' : '按项目角色筛选项目');
+  for (const [label, tag] of options) {
+    const match = row => tag === 'participant' ? !row.classList.contains('lead') : !tag || row.classList.contains(tag);
+    const button = document.createElement('button');
+    button.textContent = label + ' ' + list.filter(match).length;
+    button.setAttribute('aria-pressed',String(!tag));
+    button.onclick = () => {
+      for (const other of group.children) other.setAttribute('aria-pressed',String(other === button));
+      for (const row of list) row.classList.toggle('filtered',!match(row));
+    };
+    group.append(button);
+  }
+  section.querySelector('h2').after(group);
+}
+</script>
+```
