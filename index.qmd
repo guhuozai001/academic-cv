@@ -22,8 +22,8 @@ format:
   <nav aria-label="简历目录">
     <a class="brand" href="#top"><span>谷</span>学术简历</a>
     <a href="#papers">论文</a>
-    <a href="#projects">项目</a>
     <a href="#education">经历</a>
+    <a href="#projects">项目</a>
     <a href="#awards">荣誉</a>
     <button class="print" onclick="window.print()" aria-label="打印简历或另存为 PDF" title="打印或另存为 PDF"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6zM16 11.5h2"/></svg><span>打印简历</span></button>
   </nav>
@@ -112,6 +112,20 @@ Aijun Yang, **Shiguang Gu** [通讯作者]{.role}
 
 《农村经济与科技》2023，34(24)，4–7。
 :::
+
+## 教育与经历 [Background]{.en} {#education}
+
+2025.09 至今
+:   **贵州财经大学**　经济学院，政治经济学，博士研究生在读，预计 2029 年 6 月毕业
+
+2022.09 – 2025.07
+:   **河南科技学院**　经济管理学院，农村发展，硕士
+
+2020.01 – 2022.09
+:   **创业经历**　在河南新乡经营咖啡馆
+
+2014.09 – 2019.09
+:   **南昌职业大学**　信息技术系，电子商务，专科。2016 年 9 月至 2018 年 9 月服役，退役后复学。
 
 ## 科研项目 [Research projects]{.en} {#projects}
 
@@ -218,20 +232,6 @@ Aijun Yang, **Shiguang Gu** [通讯作者]{.role}
 
 贵州省 2023 年度哲学社会科学规划课题　23GZQN17
 :::
-
-## 教育与经历 [Background]{.en} {#education}
-
-2025.09 至今
-:   **贵州财经大学**　经济学院，政治经济学，博士研究生在读，预计 2029 年 6 月毕业
-
-2022.09 – 2025.07
-:   **河南科技学院**　经济管理学院，农村发展，硕士
-
-2020.01 – 2022.09
-:   **创业经历**　在河南新乡经营咖啡馆
-
-2014.09 – 2019.09
-:   **南昌职业大学**　信息技术系，电子商务，专科。2016 年 9 月至 2018 年 9 月服役，退役后复学。
 
 ## 荣誉与奖励 [Honors and awards]{.en} {#awards}
 
