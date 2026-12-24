@@ -1,0 +1,30 @@
+# Quarto 输出与缓存
+/.quarto/
+/_site/
+/index.html
+/index_files/
+/_freeze/
+*_cache/
+# 本地编辑器
+.vscode/
+.idea/
+.Rproj.user/
+.Rhistory
+.DS_Store
+Thumbs.db
+# 个人原件、研究资料和本地配置
+/private/
+/data/
+.env
+.env.*
+*.doc
+*.docx
+*.pdf
+*.xlsx
+*.xls
+*.dta
+*.csv
+*.parquet
+*.zip
+*.key
+*.pem
