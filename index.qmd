@@ -17,11 +17,12 @@ format:
 ---
 
 ```{=html}
-<a href="#education" class="skip">跳至个人经历</a>
+<a href="#education" class="skip">跳至学习经历</a>
 <header class="bar" id="top">
   <nav aria-label="简历目录">
     <a class="brand" href="#top">学术简历</a>
-    <a href="#education">经历</a>
+    <a href="#education">学习</a>
+    <a href="#work">工作</a>
     <a href="#papers">论文</a>
     <a href="#projects">项目</a>
     <a href="#awards">荣誉</a>
@@ -51,7 +52,7 @@ format:
 :::
 :::
 
-## 个人经历 {#education}
+## 学习经历 {#education}
 
 2025.09 – 至今
 :   **贵州财经大学**　经济学院，政治经济学博士研究生，预计 2029 年 6 月毕业
@@ -59,36 +60,44 @@ format:
 2022.09 – 2025.07
 :   **河南科技学院**　经济管理学院，农村发展硕士
 
-2020.01 – 2022.09
-:   **创业经历**　河南新乡，经营咖啡馆
+2018.09 – 2019.09
+:   **南昌职业大学**　信息技术系，电子商务专科（复学至毕业）
 
-2014.09 – 2019.09
-:   **南昌职业大学**　信息技术系，电子商务专科。2016 年 9 月至 2018 年 9 月服役，退役后复学。
+2014.09 – 2016.09
+:   **南昌职业大学**　信息技术系，电子商务专科（入伍前就读）
+
+## 工作经历 {#work}
+
+2020.01 – 2022.09
+:   **自主创业**　在河南新乡经营咖啡馆
+
+2016.09 – 2018.09
+:   **中国人民解放军**　服现役
 
 ## 学术论文 {#papers}
 
-::: {.paper .corresponding}
-Aijun Yang, Di Sang, **Shiguang Gu**. [Production Expansion, Market Absorption, and Margin-Sacrificing Competition in Manufacturing Firms: Evidence from Chinese A-Share Listed Companies](https://www.mdpi.com/2071-1050/19/1/48). *Sustainability*, 2027, 19(1), 48. [（通讯作者[，2026 年 12 月 23 日在线发表]{.online}）]{.note}
+::: {.paper .corresponding lang="en"}
+Aijun Yang, Di Sang, **Shiguang Gu**. [Production Expansion, Market Absorption, and Margin-Sacrificing Competition in Manufacturing Firms: Evidence from Chinese A-Share Listed Companies](https://www.mdpi.com/2071-1050/19/1/48). *Sustainability*, 2027, [19(1), 48.]{.volume} [(Corresponding author[, published online 23 December 2026]{.online})]{.note}
 :::
 
-::: {.paper .corresponding}
-Aijun Yang, **Shiguang Gu**. [Expanded-Reproduction Blockade and Involutionary Price Competition: Implications for Corporate Sustainability in Chinese A-Share Listed Firms](https://doi.org/10.3390/su18189514). *Sustainability*, 2026, 18(18), 9514. [（通讯作者[，2026 年 9 月在线发表]{.online}）]{.note}
+::: {.paper .corresponding lang="en"}
+Aijun Yang, **Shiguang Gu**. [Expanded-Reproduction Blockade and Involutionary Price Competition: Implications for Corporate Sustainability in Chinese A-Share Listed Firms](https://doi.org/10.3390/su18189514). *Sustainability*, 2026, [18(18), 9514.]{.volume} [(Corresponding author[, published online September 2026]{.online})]{.note}
 :::
 
-::: {.paper .first}
-**Shiguang Gu**, Min Li, Yongchun Ma. [The Impact of Inclusive Finance on Reducing the Urban-Rural Income Gap in Henan Province: An Analytical Study](https://doi.org/10.32996/jefas.2024.6.4.2). *Journal of Economics, Finance and Accounting Studies*, 2024, 6(4), 9–19.
+::: {.paper .first lang="en"}
+**Shiguang Gu**, Min Li, Yongchun Ma. [The Impact of Inclusive Finance on Reducing the Urban-Rural Income Gap in Henan Province: An Analytical Study](https://doi.org/10.32996/jefas.2024.6.4.2). *Journal of Economics, Finance and Accounting Studies*, 2024, [6(4), 9–19.]{.volume}
 :::
 
-::: {.paper .first}
-**Shiguang Gu**, Min Li, Sang Di. [Exploring the Linkage Effects between Coking Coal Futures and Carbon Emission Rights Prices under the Dual-Carbon Framework](https://doi.org/10.5539/ibr.v17n4p65). *International Business Research*, 2024, 17(4).
+::: {.paper .first lang="en"}
+**Shiguang Gu**, Min Li, Sang Di. [Exploring the Linkage Effects between Coking Coal Futures and Carbon Emission Rights Prices under the Dual-Carbon Framework](https://doi.org/10.5539/ibr.v17n4p65). *International Business Research*, 2024, [17(4).]{.volume}
 :::
 
-::: {.paper .first}
-**Shiguang Gu**, Min Li. [Forecasting Corn Futures Prices Using the LSTM Model](https://doi.org/10.70267/st9q2c95). [*Financial Economics Research*, 2024, 1(1), 1–16.]{.journal}
+::: {.paper .first lang="en"}
+**Shiguang Gu**, Min Li. [Forecasting Corn Futures Prices Using the LSTM Model](https://doi.org/10.70267/st9q2c95). [*Financial Economics Research*, 2024, [1(1), 1–16.]{.volume}]{.journal}
 :::
 
-::: {.paper}
-李敏，**谷世广**．农业生产效率测度及时空分异研究——基于 DEA-SBM 模型分析．[农村经济与科技，2023，34(24)：4–7。]{.journal}
+::: {.paper lang="zh-CN"}
+李敏, **谷世广**. 农业生产效率测度及时空分异研究——基于 DEA-SBM 模型分析. [*农村经济与科技*, 2023, [34(24), 4–7.]{.volume}]{.journal}
 :::
 
 ## 科研项目 {#projects}
